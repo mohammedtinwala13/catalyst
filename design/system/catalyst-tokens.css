@@ -1,0 +1,73 @@
+/* CATALYST design tokens. Include after any reset; use data-theme="light" or "dark" on the root. */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --catalyst-bg: #080a10;
+  --catalyst-surface: #111522;
+  --catalyst-surface-raised: #191f2e;
+  --catalyst-text: #f5f7fc;
+  --catalyst-text-muted: #a7b0c2;
+  --catalyst-border: #293044;
+  --catalyst-blue: #287bff;
+  --catalyst-blue-hover: #4c91ff;
+  --catalyst-violet: #7650e8;
+  --catalyst-metallic: #e8ecf4;
+  --catalyst-success: #38b889;
+  --catalyst-warning: #f0b44d;
+  --catalyst-danger: #f16b78;
+  --catalyst-gradient: linear-gradient(110deg, var(--catalyst-blue), var(--catalyst-violet));
+  --catalyst-font-body: Inter, "Segoe UI", Arial, sans-serif;
+  --catalyst-font-display: "Space Grotesk", Inter, "Segoe UI", sans-serif;
+  --catalyst-space-1: .25rem;
+  --catalyst-space-2: .5rem;
+  --catalyst-space-3: .75rem;
+  --catalyst-space-4: 1rem;
+  --catalyst-space-5: 1.25rem;
+  --catalyst-space-6: 1.5rem;
+  --catalyst-space-8: 2rem;
+  --catalyst-space-10: 2.5rem;
+  --catalyst-space-12: 3rem;
+  --catalyst-space-16: 4rem;
+  --catalyst-space-20: 5rem;
+  --catalyst-space-24: 6rem;
+  --catalyst-radius-sm: 6px;
+  --catalyst-radius-md: 10px;
+  --catalyst-radius-lg: 16px;
+  --catalyst-radius-xl: 24px;
+  --catalyst-radius-pill: 999px;
+  --catalyst-shadow-sm: 0 2px 8px rgb(0 0 0 / .18);
+  --catalyst-shadow-md: 0 12px 32px rgb(0 0 0 / .28);
+  --catalyst-shadow-lg: 0 24px 64px rgb(0 0 0 / .4);
+  --catalyst-glow-blue: 0 0 24px rgb(40 123 255 / .24);
+  --catalyst-glow-violet: 0 0 28px rgb(118 80 232 / .2);
+  --catalyst-ease: cubic-bezier(.2, .8, .2, 1);
+  --catalyst-duration-fast: 160ms;
+  --catalyst-duration-normal: 240ms;
+  --catalyst-container: 1200px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --catalyst-bg: #f5f7fa;
+  --catalyst-surface: #fff;
+  --catalyst-surface-raised: #ebeff5;
+  --catalyst-text: #151925;
+  --catalyst-text-muted: #566174;
+  --catalyst-border: #d6dce6;
+  --catalyst-blue: #1764e8;
+  --catalyst-blue-hover: #0c54cf;
+  --catalyst-violet: #6943d6;
+  --catalyst-metallic: #dde3ee;
+  --catalyst-success: #16764f;
+  --catalyst-warning: #94600b;
+  --catalyst-danger: #be3446;
+  --catalyst-shadow-sm: 0 2px 8px rgb(21 25 37 / .07);
+  --catalyst-shadow-md: 0 12px 32px rgb(21 25 37 / .12);
+  --catalyst-shadow-lg: 0 24px 64px rgb(21 25 37 / .18);
+  --catalyst-glow-blue: 0 0 20px rgb(23 100 232 / .12);
+  --catalyst-glow-violet: 0 0 22px rgb(105 67 214 / .1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --catalyst-duration-fast: 1ms; --catalyst-duration-normal: 1ms; }
+}

@@ -1,0 +1,135 @@
+/* Supplied C mark and original wordmark artwork, shared across both themes. */
+.brand { gap: 8px; }
+body[data-page="home"] .brand { width: auto; }
+body[data-page="home"] .brand .logo-symbol img { width: 32px; height: 25px; max-height: none; }
+body[data-page="home"] .brand .wordmark-crop img { width: 100%; height: 100%; max-height: none; }
+.logo-symbol { display: grid; place-items: center; width: 34px; height: 32px; flex: none; color: var(--catalyst-text); }
+.logo-symbol img { display: block; width: 32px; height: 25px; object-fit: contain; filter: invert(1); transition: filter .25s ease, transform .35s ease; }
+[data-theme="light"] .logo-symbol img { filter: none; }
+.brand:hover .logo-symbol img { transform: scale(1.06); }
+.wordmark-crop { position: relative; display: block; overflow: hidden; width: 180px; aspect-ratio: 920 / 180; flex: none; }
+.wordmark-crop img { display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; filter: none; mix-blend-mode: screen; transition: filter .25s ease; }
+[data-theme="light"] .wordmark-crop img { filter: invert(1); mix-blend-mode: multiply; }
+.site-footer .wordmark-crop { width: 180px; }
+.theme-toggle { transition: background .2s ease, color .2s ease, transform .25s ease; }
+.theme-toggle:hover { transform: rotate(-8deg); }
+.nav-links a[href="register.html"] { margin-left: auto; color: #fff; background: linear-gradient(110deg, #287bff, #7650e8); font-weight: 650; }
+.nav-links a[href="register.html"]:hover { color: #fff; filter: brightness(1.08); }
+[data-theme="light"] .nav-links a[href="register.html"] { color: #fff; }
+body[data-page="home"] .nav-links a[href="register.html"] { color: #fff; }
+[data-theme="light"] body[data-page="home"] .nav-actions .btn.quiet { background: transparent; color: #33465d; }
+[data-theme="light"] body[data-page="home"] .nav-actions .btn.quiet:hover { background: #e8f3fc; }
+[data-theme="dark"] body[data-page="home"] .nav-actions .btn.quiet { background: transparent; color: #d4ddec; }
+
+/* The light landing journey has a sky and cloud palette throughout its scroll atmosphere. */
+[data-theme="light"] body[data-page="home"] {
+  --home-bg: #f4faff; --home-panel: #fff; --home-panel-raised: #edf6ff;
+  --home-text: #14243b; --home-muted: #4f6076; --home-line: #d7e7f5;
+  --home-blue: #1764e8; --home-violet: #6952d9;
+  background: var(--home-bg); color: var(--home-text);
+}
+[data-theme="light"] body[data-page="home"] .site-header { background: rgb(249 252 255 / .87); border-color: #d9e8f5; }
+[data-theme="light"] body[data-page="home"] .nav-links a { color: #40536b; }
+[data-theme="light"] body[data-page="home"] .nav-links a:hover { color: #0d2340; background: #e8f3fc; }
+[data-theme="light"] body[data-page="home"] .theme-toggle,
+[data-theme="light"] body[data-page="home"] .hamburger { background: #fff; color: #172a43; border-color: #d5e3ef; }
+[data-theme="light"] body[data-page="home"] .site-footer { background: #eaf4fb; border-color: #d3e3f0; }
+[data-theme="light"] body[data-page="home"] .footer-title { color: #172a43; }
+[data-theme="light"] body[data-page="home"] .site-footer a,
+[data-theme="light"] body[data-page="home"] .site-footer p,
+[data-theme="light"] body[data-page="home"] .copyright { color: #52647a; }
+[data-theme="light"] body[data-page="home"] .site-footer a:hover { color: #0a54c5; }
+[data-theme="light"] body[data-page="home"] .nav-actions .btn { color: #fff; }
+[data-theme="light"] .journey-atmosphere { background: #f3faff; }
+[data-theme="light"] .journey .atm { background-color: #f3faff; }
+[data-theme="light"] .journey .atm-0 { background: radial-gradient(ellipse 60% 55% at 74% 46%, #83cfff55, transparent 70%), radial-gradient(ellipse 50% 40% at 12% 100%, #a9b9ff40, transparent 70%), #f6fbff; }
+[data-theme="light"] .journey .atm-1 { background: radial-gradient(ellipse 55% 50% at 50% 45%, #82c5ff52, transparent 72%), radial-gradient(ellipse 40% 40% at 90% 10%, #b6a9ff42, transparent 70%), #f3faff; }
+[data-theme="light"] .journey .atm-2 { background: radial-gradient(ellipse 55% 45% at 14% 28%, #90d6ff55, transparent 70%), radial-gradient(ellipse 50% 45% at 88% 85%, #b5b0ff42, transparent 70%), #f7fbff; }
+[data-theme="light"] .journey .atm-3 { background: radial-gradient(ellipse 55% 60% at 78% 52%, #7ac2ff58, transparent 70%), radial-gradient(ellipse 35% 35% at 8% 12%, #b9c7ff42, transparent 70%), #f2f9ff; }
+[data-theme="light"] .journey .atm-4 { background: radial-gradient(ellipse 55% 60% at 20% 48%, #b2a6ff50, transparent 70%), radial-gradient(ellipse 40% 40% at 92% 8%, #86d2ff42, transparent 70%), #f7fbff; }
+[data-theme="light"] .journey .atm-5 { background: radial-gradient(ellipse 70% 40% at 50% 0%, #8ccfff55, transparent 70%), radial-gradient(ellipse 70% 40% at 50% 100%, #bcaeff40, transparent 70%), #f5faff; }
+[data-theme="light"] .journey .atm-6 { background: radial-gradient(ellipse 55% 55% at 82% 40%, #b1a3ff50, transparent 70%), radial-gradient(ellipse 45% 45% at 8% 78%, #83ceff45, transparent 70%), #f5faff; }
+[data-theme="light"] .journey .atm-7 { background: radial-gradient(ellipse 50% 50% at 50% 56%, #83c9ff5c, transparent 68%), radial-gradient(ellipse 80% 60% at 50% 62%, #b0a5ff4a, transparent 75%), #f4faff; }
+[data-theme="light"] .journey .catalyst-hero::after { background: linear-gradient(90deg, rgb(246 251 255 / .97) 0%, rgb(246 251 255 / .88) 38%, rgb(246 251 255 / .38) 78%, rgb(246 251 255 / .1)), linear-gradient(0deg, #f4faff 0%, transparent 25%, transparent 80%, #f4faff80); }
+[data-theme="light"] .hero-title,
+[data-theme="light"] .journey .home-section h2,
+[data-theme="light"] .journey .home-cta h2 { color: #12243d; }
+[data-theme="light"] .hero-title-accent { background-image: linear-gradient(100deg, #14243b 8%, #1764e8 55%, #7256da 93%); }
+[data-theme="light"] .hero-copy,
+[data-theme="light"] .journey .home-section p,
+[data-theme="light"] .journey .home-cta p { color: #4d5f76; }
+[data-theme="light"] .hero-kicker,
+[data-theme="light"] .hero-foot,
+[data-theme="light"] .scroll-cue { color: #53667e; }
+[data-theme="light"] .hero-button-quiet { border-color: #a9c3dd; color: #263d59; background: rgb(255 255 255 / .55); }
+[data-theme="light"] .home-section,
+[data-theme="light"] .home-intro,
+[data-theme="light"] .home-discovery,
+[data-theme="light"] .home-opportunities,
+[data-theme="light"] .home-cta { color: #172a43; }
+[data-theme="light"] .home-eyebrow { color: #155dc8; }
+[data-theme="light"] .home-section h2 em,
+[data-theme="light"] .home-cta h2 em { color: #2869cc; }
+[data-theme="light"] .home-process,
+[data-theme="light"] .home-students,
+[data-theme="light"] .home-founders,
+[data-theme="light"] .home-discovery,
+[data-theme="light"] .home-opportunities,
+[data-theme="light"] .home-cta { background: transparent; border-color: transparent; }
+[data-theme="light"] .process-card,
+[data-theme="light"] .student-panel,
+[data-theme="light"] .home-startup-card,
+[data-theme="light"] .internship-card,
+[data-theme="light"] .cofounder-feature,
+[data-theme="light"] .founder-quote { background: rgb(255 255 255 / .82); border-color: #d1e2f1; color: #172a43; box-shadow: 0 16px 48px rgb(52 106 158 / .10); }
+[data-theme="light"] .student-panel *,
+[data-theme="light"] .home-startup-card *,
+[data-theme="light"] .internship-card *,
+[data-theme="light"] .cofounder-feature *,
+[data-theme="light"] .founder-quote * { color: inherit; }
+[data-theme="light"] .student-panel strong,
+[data-theme="light"] .home-startup-card h3,
+[data-theme="light"] .internship-card h3,
+[data-theme="light"] .cofounder-feature h3 { color: #142943; }
+[data-theme="light"] .student-match { background: #f4f9fd; border-color: #d3e2ef; }
+[data-theme="light"] .student-match-title small,
+[data-theme="light"] .student-match > div small { color: #5e7086; }
+[data-theme="light"] .student-match > div strong { color: #142943; }
+[data-theme="light"] .student-match > div span { color: #53677e; }
+[data-theme="light"] .match-arrow { color: #1b5ab2; }
+[data-theme="light"] .benefit-list li,
+[data-theme="light"] .home-text-link,
+[data-theme="light"] .home-outline-link,
+[data-theme="light"] .student-panel-link,
+[data-theme="light"] .cofounder-link { color: #1b4e89; }
+[data-theme="light"] .home-outline-link { border-color: #b8cfe4; }
+[data-theme="light"] .network-flow { opacity: .52; }
+.network-flow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: .82; }
+.journey-chapter { position: relative; z-index: 1; }
+.hero-lockup { display: flex; align-items: center; gap: clamp(10px, 1.7vw, 22px); width: max-content; max-width: 100%; }
+.hero-mark { width: clamp(54px, 8vw, 112px); height: auto; flex: none; filter: invert(1); }
+[data-theme="light"] .hero-mark { filter: none; }
+.hero-wordmark { display: block; position: relative; width: clamp(225px, 26vw, 360px); height: auto; aspect-ratio: 920 / 180; overflow: hidden; }
+.hero-wordmark img { display: block; position: static; width: 100%; height: 100%; max-width: none; object-fit: contain; mix-blend-mode: screen; }
+[data-theme="light"] .hero-wordmark img { filter: invert(1); mix-blend-mode: multiply; }
+.hero-logo .hero-lockup { transform-origin: left center; }
+@keyframes catalyst-mark-arrive { from { opacity: .35; transform: scale(.88); } to { opacity: 1; transform: scale(1); } }
+@keyframes catalyst-wordmark-reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+.hero-logo .hero-mark { animation: catalyst-mark-arrive .72s .18s both cubic-bezier(.2,.8,.2,1); }
+.hero-logo .hero-wordmark { animation: catalyst-wordmark-reveal .85s .28s both cubic-bezier(.2,.8,.2,1); }
+@media (max-width: 760px) {
+  .wordmark-crop { width: 148px; }
+  .brand { gap: 6px; }
+  .logo-symbol { width: 28px; }
+  .logo-symbol img { width: 28px; }
+  .hero-lockup { gap: 12px; }
+  .hero-wordmark { width: min(64vw, 355px); height: auto; aspect-ratio: 920 / 180; }
+}
+.hero-logo { width: auto; }
+.hero-logo img.hero-mark { width: clamp(54px, 8vw, 112px); height: auto; max-height: none; object-fit: contain; }
+.hero-logo img.hero-wordmark-art { display: block; position: static; width: 100%; height: 100%; max-height: none; object-fit: contain; }
+@media (max-width: 400px) { .wordmark-crop { width: 126px; } }
+@media (prefers-reduced-motion: reduce) {
+  .brand:hover .logo-symbol img, .theme-toggle:hover { transform: none; }
+  .hero-logo .hero-mark, .hero-logo .hero-wordmark { animation: none; clip-path: none; }
+}
